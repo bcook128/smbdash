@@ -65,8 +65,8 @@ def dashboard(stdscr):
         half_w = w // 2
 
         # fetch data
-        procs_out = run("sudo smbstatus --processes")
-        locks_out = run("sudo smbstatus --locks")
+        procs_out = run("smbstatus --processes")
+        locks_out = run("smbstatus --locks")
         procmap = parse_processes(procs_out)
         locks = parse_locks(locks_out, procmap)
 
